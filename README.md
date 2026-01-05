@@ -32,7 +32,7 @@ ArtStore Frontend is a React-based web application that provides a responsive us
 1. Clone the repository
 2. Install dependencies using `npm install`
 3. Start the application using `npm start`
-4. Access the app at `http://localhost:3000`
+4. Access the app at `http://localhost:5173`
 
 ## Future Enhancements
 - UI performance optimization
